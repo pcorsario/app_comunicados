@@ -1,0 +1,851 @@
+[
+  {
+    "id": "mod-1",
+    "mes": "NOVIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "1",
+    "asignatura": "SISTEMAS OPERATIVOS",
+    "docente": "PhD. Fabricio Rolando Marcillo Vera",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Martes 24 de noviembre",
+      "Martes 01 de diciembre",
+      "Martes 08 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-2",
+    "mes": "NOVIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "2",
+    "asignatura": "BASE DE DATOS",
+    "docente": "MSC. Patricio Neptali Vaca Escobar",
+    "inicioLunesISO": "2026-11-16",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Miércoles 18 de noviembre",
+      "Miércoles 25 de noviembre",
+      "Miércoles 02 de diciembre",
+      "Miércoles 09 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-3",
+    "mes": "DICIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "3",
+    "asignatura": "COMUNICACION E INTERACCION EFECTIVA",
+    "docente": "Mag. Sandra Beronica Arellano Villa",
+    "inicioLunesISO": "2026-12-07",
+    "finTexto": "Domingo 17 de enero 2027",
+    "clases": [
+      "Jueves 10 de diciembre",
+      "Jueves 17 de diciembre",
+      "Jueves 07 de enero",
+      "Jueves 14 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-4",
+    "mes": "ENERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "4",
+    "asignatura": "INTRODUCCION A LA PROGRAMACION",
+    "docente": "Mag. Jorge Luis Loor Párraga",
+    "inicioLunesISO": "2027-01-04",
+    "finTexto": "Domingo 31 de enero 2027",
+    "clases": [
+      "Viernes 08 de enero",
+      "Viernes 15 de enero",
+      "Viernes 22 de enero",
+      "Viernes 29 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-5",
+    "mes": "ENERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "5",
+    "asignatura": "HABILIDADES DIGITALES Y TECNOLOGICAS",
+    "docente": "Mag. Angelo Semanate Esquivel",
+    "inicioLunesISO": "2027-01-25",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Jueves 28 de enero",
+      "Jueves 04 de febrero",
+      "Jueves 11 de febrero",
+      "Jueves 18 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-6",
+    "mes": "ENERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "6",
+    "asignatura": "PROCESAMIENTO DE LENGUAJE NATURAL",
+    "docente": "Mag. Francisco Javier Maldonado Paez",
+    "inicioLunesISO": "2027-01-25",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Martes 26 de enero",
+      "Martes 02 de febrero",
+      "Martes 09 de febrero",
+      "Martes 16 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-7",
+    "mes": "FEBRERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "7",
+    "asignatura": "PROGRAMACION AVANZADA",
+    "docente": "Mag. Segundo Amilcar Mena Bermeo",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Jueves 25 de febrero",
+      "Jueves 04 de marzo",
+      "Jueves 11 de marzo",
+      "Jueves 18 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-8",
+    "mes": "FEBRERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "8",
+    "asignatura": "ORGANIZACION Y ARQUITECTURA COMPUTACIONAL",
+    "docente": "PhD. Fabricio Rolando Marcillo Vera",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Viernes 26 de febrero",
+      "Viernes 05 de marzo",
+      "Viernes 12 de marzo",
+      "Viernes 19 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-9",
+    "mes": "NOVIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "1",
+    "asignatura": "ESTRUCTURAS DE DATOS Y ALGORITMOS",
+    "docente": "Mag. Eugenio Rafael Mora Zambrano",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 06 de diciembre 2026",
+    "clases": [
+      "Jueves 26 de noviembre",
+      "Jueves 03 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-10",
+    "mes": "NOVIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "2",
+    "asignatura": "PROGRAMACION ORIENTADA A OBJETOS",
+    "docente": "Mag. Monica Alexandra Uyana Garcia",
+    "inicioLunesISO": "2026-11-16",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Viernes 20 de noviembre",
+      "Viernes 27 de noviembre",
+      "Viernes 04 de diciembre",
+      "Viernes 11 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-11",
+    "mes": "DICIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "3",
+    "asignatura": "CRIPTOGRAFIA Y CIBERSEGURIDAD",
+    "docente": "PhD. Fabricio Rolando Marcillo Vera",
+    "inicioLunesISO": "2026-12-14",
+    "finTexto": "Domingo 24 de enero 2027",
+    "clases": [
+      "Jueves 17 de diciembre",
+      "Jueves 07 de enero",
+      "Jueves 14 de enero",
+      "Jueves 21 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-12",
+    "mes": "ENERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "4",
+    "asignatura": "PRINCIPIOS DE LA ROBOTICA AUTONOMA",
+    "docente": "PhD. Junior Rafael Figueroa Olmedo",
+    "inicioLunesISO": "2027-01-25",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Miércoles 27 de enero",
+      "Miércoles 03 de febrero",
+      "Miércoles 10 de febrero",
+      "Miércoles 17 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-13",
+    "mes": "FEBRERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "5",
+    "asignatura": "MODELADO Y SIMULACION DE SISTEMAS",
+    "docente": "Mag. Junior Rafael Figueroa Olmedo",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Jueves 25 de febrero",
+      "Jueves 04 de marzo",
+      "Jueves 11 de marzo",
+      "Jueves 18 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-14",
+    "mes": "FEBRERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "6",
+    "asignatura": "DESARROLLO PERSONAL Y PROFESIONAL",
+    "docente": "Mag. Alejandro Paul Ruiz Lagua",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 14 de marzo 2027",
+    "clases": [
+      "Viernes 26 de febrero",
+      "Viernes 05 de marzo",
+      "Viernes 12 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-15",
+    "mes": "NOVIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "1",
+    "asignatura": "METAHEURISTICA",
+    "docente": "PhD. Junior Rafael Figueroa Olmedo",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Miércoles 25 de noviembre",
+      "Miércoles 02 de diciembre",
+      "Miércoles 09 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-16",
+    "mes": "NOVIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "2",
+    "asignatura": "REDES NEURONALES",
+    "docente": "Mag. Francisco Javier Maldonado Paez",
+    "inicioLunesISO": "2026-11-16",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Viernes 20 de noviembre",
+      "Viernes 27 de noviembre",
+      "Viernes 04 de diciembre",
+      "Viernes 11 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-17",
+    "mes": "DICIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "3",
+    "asignatura": "RAZONAMIENTO ARTIFICIAL",
+    "docente": "Mag. Jairo Javier Goyes Mosquera",
+    "inicioLunesISO": "2026-12-14",
+    "finTexto": "Domingo 24 de enero 2027",
+    "clases": [
+      "Miércoles 16 de diciembre",
+      "Miércoles 06 de enero",
+      "Miércoles 13 de enero",
+      "Miércoles 20 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-18",
+    "mes": "DICIEMBRE",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "4",
+    "asignatura": "COMPUTACIÓN EN LA NUBE",
+    "docente": "Mag. Patricio Neptali Vaca Escobar",
+    "inicioLunesISO": "2026-12-14",
+    "finTexto": "Domingo 24 de enero 2027",
+    "clases": [
+      "Viernes 18 de diciembre",
+      "Viernes 08 de enero",
+      "Viernes 15 de enero",
+      "Viernes 22 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-19",
+    "mes": "ENERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "5",
+    "asignatura": "INGENIERIA DE SOFTWARE PARA SISTEMAS INTELIGENTES",
+    "docente": "Mag. Luis Patricio Calo Catota",
+    "inicioLunesISO": "2027-01-25",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Jueves 28 de enero",
+      "Jueves 04 de febrero",
+      "Jueves 11 de febrero",
+      "Jueves 18 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-20",
+    "mes": "FEBRERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "8",
+    "asignatura": "DESARROLLO DE EMPRENDIMIENTOS Y RESPONSABILIDAD SOCIAL",
+    "docente": "Mag. Pamela Del Rocio Fajardo Vanegas",
+    "inicioLunesISO": "2027-02-01",
+    "finTexto": "Domingo 28 de febrero 2027",
+    "clases": [
+      "Martes 02 de febrero",
+      "Martes 09 de febrero",
+      "Martes 16 de febrero",
+      "Martes 23 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-21",
+    "mes": "FEBRERO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "6",
+    "asignatura": "VISION ARTIFICIAL Y DEEP LEARNING",
+    "docente": "Mag. Jairo Javier Goyes Mosquera",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Viernes 26 de febrero",
+      "Viernes 05 de marzo",
+      "Viernes 12 de marzo",
+      "Viernes 19 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-22",
+    "mes": "MARZO",
+    "carrera": "INTELIGENCIA ARTIFICIAL",
+    "nivel": "TERCER NIVEL",
+    "modulo": "7",
+    "asignatura": "INVESTIGACIÓN APLICADA Y TITULACIÓN",
+    "docente": "Mag. Investigacion Docente Coloca",
+    "inicioLunesISO": "2027-03-01",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Miércoles 03 de marzo",
+      "Miércoles 10 de marzo",
+      "Miércoles 17 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-23",
+    "mes": "NOVIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "1",
+    "asignatura": "PROGRAMACION ORIENTADA A OBJETOS I",
+    "docente": "PhD. Monica Alexandra Uyana Garcia",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Viernes 27 de noviembre",
+      "Viernes 04 de diciembre",
+      "Viernes 11 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-24",
+    "mes": "DICIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "2",
+    "asignatura": "COMUNICACION ORAL Y ESCRITA",
+    "docente": "Mag. Sandra Beronica Arellano Villa",
+    "inicioLunesISO": "2026-12-07",
+    "finTexto": "Domingo 10 de enero 2027",
+    "clases": [
+      "Jueves 10 de diciembre",
+      "Jueves 17 de diciembre",
+      "Jueves 07 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-25",
+    "mes": "ENERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "3",
+    "asignatura": "LENGUAJE DE PROGRAMACION I",
+    "docente": "Mag. Jorge Luis Loor Párraga",
+    "inicioLunesISO": "2027-01-04",
+    "finTexto": "Domingo 31 de enero 2027",
+    "clases": [
+      "Viernes 08 de enero",
+      "Viernes 15 de enero",
+      "Viernes 22 de enero",
+      "Viernes 29 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-26",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "4",
+    "asignatura": "MATEMATICA DISCRETA",
+    "docente": "Mag. Rodrigo Bladimir Bastidas Chalan",
+    "inicioLunesISO": "2027-02-01",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Viernes 05 de febrero",
+      "Viernes 12 de febrero",
+      "Viernes 19 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-27",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "5",
+    "asignatura": "METODOLOGIA DE DESARROLLO DE SOFTWARE",
+    "docente": "Mag. Eugenio Rafael Mora Zambrano",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 14 de marzo 2027",
+    "clases": [
+      "Jueves 25 de febrero",
+      "Jueves 04 de marzo",
+      "Jueves 11 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-28",
+    "mes": "ENERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "PRIMER NIVEL",
+    "modulo": "TRANSVERSAL",
+    "asignatura": "ANALISIS Y DISEÑO DE SISTEMAS",
+    "docente": "Mag. Francisco Javier Maldonado Paez",
+    "inicioLunesISO": "2027-01-18",
+    "finTexto": "Domingo 28 de febrero 2027",
+    "clases": [
+      "Martes 19 de enero",
+      "Martes 02 de febrero",
+      "Martes 16 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-29",
+    "mes": "NOVIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "1",
+    "asignatura": "SISTEMAS OPERATIVOS",
+    "docente": "PhD. Fabricio Rolando Marcillo Vera",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 13 de diciembre 2026",
+    "clases": [
+      "Martes 24 de noviembre",
+      "Martes 01 de diciembre",
+      "Martes 08 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-30",
+    "mes": "DICIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "2",
+    "asignatura": "PROGRAMACION ORIENTADA A OBJETOS II",
+    "docente": "PhD. Jairo Javier Goyes Mosquera",
+    "inicioLunesISO": "2026-12-07",
+    "finTexto": "Domingo 10 de enero 2027",
+    "clases": [
+      "Viernes 11 de diciembre",
+      "Viernes 18 de diciembre",
+      "Viernes 08 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true,
+    "cronogramaEventos": [
+      "2026-12-13|**REMEDIAL DEL MODULO_1 PAO|azul"
+    ]
+  },
+  {
+    "id": "mod-31",
+    "mes": "ENERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "2",
+    "asignatura": "APLICACIONES WEB I (PRACTICAS DE SERVICIO COMUNITARIAS)",
+    "docente": "Mag. Patricio Neptali Vaca Escobar",
+    "inicioLunesISO": "2027-01-11",
+    "finTexto": "Domingo 31 de enero 2027",
+    "clases": [
+      "Miércoles 13 de enero",
+      "Miércoles 20 de enero",
+      "Miércoles 27 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-32",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "4",
+    "asignatura": "BASE DE DATOS I",
+    "docente": "Mag. Monica Alexandra Uyana Garcia",
+    "inicioLunesISO": "2027-02-01",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Jueves 04 de febrero",
+      "Jueves 11 de febrero",
+      "Jueves 18 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-33",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "5",
+    "asignatura": "CONTABILIDAD GENERAL",
+    "docente": "Mag. Diana Celeste Gonzalez Castillo",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Jueves 25 de febrero",
+      "Jueves 04 de marzo",
+      "Jueves 11 de marzo",
+      "Jueves 18 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-34",
+    "mes": "ENERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "SEGUNDO NIVEL",
+    "modulo": "TRANSVERSAL",
+    "asignatura": "LENGUAJE DE PROGRAMACION II",
+    "docente": "Mag. Segundo Amilcar Mena Bermeo",
+    "inicioLunesISO": "2027-01-11",
+    "finTexto": "Domingo 07 de marzo 2027",
+    "clases": [
+      "Viernes 15 de enero",
+      "Viernes 29 de enero",
+      "Viernes 12 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-35",
+    "mes": "NOVIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "TERCER NIVEL",
+    "modulo": "1",
+    "asignatura": "METODOLOGIA DE LA INVESTIGACION",
+    "docente": "Mag. Lorena Fernanda Cusme Velez",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 06 de diciembre 2026",
+    "clases": [
+      "Miércoles 25 de noviembre",
+      "Miércoles 02 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": false
+  },
+  {
+    "id": "mod-36",
+    "mes": "DICIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "TERCER NIVEL",
+    "modulo": "2",
+    "asignatura": "AUDITORIA INFORMATICA",
+    "docente": "PhD. Eugenio Rafael Mora Zambrano",
+    "inicioLunesISO": "2026-12-07",
+    "finTexto": "Domingo 10 de enero 2027",
+    "clases": [
+      "Jueves 10 de diciembre",
+      "Jueves 17 de diciembre",
+      "Jueves 07 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": false
+  },
+  {
+    "id": "mod-37",
+    "mes": "DICIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "TERCER NIVEL",
+    "modulo": "2",
+    "asignatura": "REDES I",
+    "docente": "Mag. Francisco Javier Maldonado Paez",
+    "inicioLunesISO": "2026-12-07",
+    "finTexto": "Domingo 10 de enero 2027",
+    "clases": [
+      "Miércoles 09 de diciembre",
+      "Miércoles 16 de diciembre",
+      "Miércoles 06 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": false
+  },
+  {
+    "id": "mod-38",
+    "mes": "ENERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "TERCER NIVEL",
+    "modulo": "3",
+    "asignatura": "APLICACIONES MOVILES I",
+    "docente": "Mag. Luis Patricio Calo Catota",
+    "inicioLunesISO": "2027-01-11",
+    "finTexto": "Domingo 31 de enero 2027",
+    "clases": [
+      "Jueves 14 de enero",
+      "Jueves 21 de enero",
+      "Jueves 28 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": false
+  },
+  {
+    "id": "mod-39",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "TERCER NIVEL",
+    "modulo": "4",
+    "asignatura": "APLICACIONES WEB II",
+    "docente": "Mag. Patricio Neptali Vaca Escobar",
+    "inicioLunesISO": "2027-02-01",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Jueves 04 de febrero",
+      "Jueves 11 de febrero",
+      "Jueves 18 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": false
+  },
+  {
+    "id": "mod-40",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "TERCER NIVEL",
+    "modulo": "5",
+    "asignatura": "BASE DE DATOS II PRÁCTICAS LABORALES (BASE DE DATOS II)",
+    "docente": "Mag. Monica Alexandra Uyana Garcia",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Jueves 25 de febrero",
+      "Jueves 04 de marzo",
+      "Jueves 11 de marzo",
+      "Jueves 18 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": false
+  },
+  {
+    "id": "mod-41",
+    "mes": "NOVIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "CUARTO NIVEL",
+    "modulo": "1",
+    "asignatura": "APLICACION DISTRIBUIDAS",
+    "docente": "Mag. Segundo Amilcar Mena Bermeo",
+    "inicioLunesISO": "2026-11-23",
+    "finTexto": "Domingo 06 de diciembre 2026",
+    "clases": [
+      "Viernes 27 de noviembre",
+      "Viernes 04 de diciembre"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-42",
+    "mes": "DICIEMBRE",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "CUARTO NIVEL",
+    "modulo": "2",
+    "asignatura": "DISEÑO Y GESTION DE PROYECTOS",
+    "docente": "Mag. Jorge Luis Loor Párraga",
+    "inicioLunesISO": "2026-12-07",
+    "finTexto": "Domingo 10 de enero 2027",
+    "clases": [
+      "Jueves 10 de diciembre",
+      "Jueves 17 de diciembre",
+      "Jueves 07 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-43",
+    "mes": "ENERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "CUARTO NIVEL",
+    "modulo": "3",
+    "asignatura": "DESARROLLO DE PORTALES EMPRESARIALES O CORPORATIVOS PRACTICAS LABORALES (DESARROLLO DE PORTALES EMPRESARIALES O CORPORATIVOS)",
+    "docente": "Mag. Patricio Neptali Vaca Escobar",
+    "inicioLunesISO": "2027-01-11",
+    "finTexto": "Domingo 31 de enero 2027",
+    "clases": [
+      "Jueves 14 de enero",
+      "Jueves 21 de enero",
+      "Jueves 28 de enero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-44",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "CUARTO NIVEL",
+    "modulo": "4",
+    "asignatura": "USABILIDAD Y ACCESIBILIDAD",
+    "docente": "PhD. Eugenio Rafael Mora Zambrano",
+    "inicioLunesISO": "2027-02-01",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Jueves 04 de febrero",
+      "Jueves 11 de febrero",
+      "Jueves 18 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-45",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "CUARTO NIVEL",
+    "modulo": "4",
+    "asignatura": "APLICACIONES MOVILES II",
+    "docente": "Mag. Segundo Amilcar Mena Bermeo",
+    "inicioLunesISO": "2027-02-01",
+    "finTexto": "Domingo 21 de febrero 2027",
+    "clases": [
+      "Viernes 05 de febrero",
+      "Viernes 12 de febrero",
+      "Viernes 19 de febrero"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  },
+  {
+    "id": "mod-46",
+    "mes": "FEBRERO",
+    "carrera": "DESARROLLO DE SOFTWARE",
+    "nivel": "CUARTO NIVEL",
+    "modulo": "5",
+    "asignatura": "GESTION Y ADMINISTRACION DE REDES",
+    "docente": "PhD. Fabricio Rolando Marcillo Vera",
+    "inicioLunesISO": "2027-02-22",
+    "finTexto": "Domingo 21 de marzo 2027",
+    "clases": [
+      "Jueves 25 de febrero",
+      "Jueves 04 de marzo",
+      "Jueves 11 de marzo",
+      "Jueves 18 de marzo"
+    ],
+    "horario": "20:00 a 22:00 horas",
+    "habilitado": true
+  }
+]
